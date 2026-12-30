@@ -2,9 +2,9 @@
 :root {
   --paper: #fff;
   --text: #333;
-  --heading: #252a30;
+  --heading: #666;
   --secondary: #595959;
-  --link: #0764b2;
+  --link: #0076df;
   --rule: #e8e8e8;
   scroll-padding-top: 80px;
 }
@@ -22,7 +22,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  font: 400 1rem/1.6 Helvetica, Arial, sans-serif;
+  font: 100 1rem/1.5 Helvetica, Arial, sans-serif;
   color: var(--text);
   background: var(--paper);
 }
@@ -40,24 +40,22 @@ header {
 }
 header .wrap { display: flex; align-items: center; min-height: 56px }
 header a { color: inherit }
-header nav a:last-child { color: var(--link) }
 header nav { display: flex; gap: 24px; margin-left: auto }
 .name { font-size: 1.25rem; letter-spacing: -1px }
 main.wrap { margin: 0 auto; padding: 2.65rem 0 3rem }
-h1, h2 { color: var(--heading); margin: 0 }
-h1 { font-size: 2.625rem; font-weight: 500; line-height: 1.1; letter-spacing: -1.25px }
-h2 { font-size: 1.38rem; font-weight: 500; letter-spacing: -.4px; line-height: 1.3; margin-bottom: .7rem }
+h1, h2 { font-family: Helvetica, sans-serif; font-weight: 100; color: var(--heading); margin: 0 }
+h1 { font-size: 2.625rem; line-height: 1; letter-spacing: -1px }
+h2 { font-size: 1.4rem; line-height: 1.25; margin-bottom: .7rem }
 p { margin: 0 }
 p + p { margin-top: .8rem }
-main a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 30%, transparent); text-underline-offset: 3px }
-main a:hover { text-decoration-color: currentColor }
+main a { text-underline-offset: 3px }
 .intro h1 { margin-bottom: .9rem }
-.contact { display: flex; column-gap: 1.4rem; flex-wrap: wrap; font-size: .96rem }
+.contact { display: flex; column-gap: 1.4rem; flex-wrap: wrap; font-size: .9rem; line-height: 1.6 }
 section, article { margin-top: 1.85rem }
-.detail h1 { font-size: 2.1rem }
+.detail h1 { font-size: 1.875rem; line-height: 1.25; letter-spacing: normal }
 article { padding-top: 1.6rem; border-top: 1px solid var(--rule) }
-article h2 { margin-bottom: .3rem }
-.meta { font-size: .92rem; color: var(--secondary) }
+article h2 { font-size: 1.55rem; line-height: 1.3; margin-bottom: .3rem }
+.meta { font-size: .9rem; color: var(--secondary) }
 footer.wrap {
   margin: auto auto 0;
   padding: 1rem 0 1.4rem;
@@ -65,7 +63,8 @@ footer.wrap {
   color: var(--secondary);
   display: flex;
   justify-content: space-between;
-  font-size: .875rem;
+  font-size: .8125rem;
+  font-weight: 300;
 }
 .theme { padding: 0 }
 @media (max-width: 640px) {
@@ -73,7 +72,7 @@ footer.wrap {
   header .wrap { min-height: 50px }
   header nav a { padding: 7px 0 }
   main.wrap { padding: 1.9rem 0 2.35rem }
-  h1, .detail h1 { font-size: 2rem }
-  h2 { font-size: 1.28rem }
+  h1 { font-size: 1.8rem }
+  article h2 { font-size: 1.35rem }
   .name { font-size: 1.1rem }
 }
