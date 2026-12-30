@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <title>Terry Qiu | Projects</title>
-<meta name="description" content="Terry Qiu’s implementations of a Gomoku search engine and the SR3 image super-resolution model.">
+<meta name="description" content="CUDA kernels for sparse matrix–vector multiplication and CNN inference, a Gomoku engine, and SR3 image super-resolution by Terry Qiu.">
 <link rel="stylesheet" href="style.css">
 <script defer src="site.js"></script>
 </head>
@@ -19,6 +19,17 @@
 </div></header>
 <main class="wrap detail">
 <h1>Projects</h1>
+<article id="spmv">
+  <h2>Sparse matrix–vector multiplication on GPUs</h2>
+  <p>When some rows of a sparse matrix contain many more nonzero entries than others, assigning one GPU thread to each row can leave most threads waiting for a few to finish.</p>
+  <p>I wrote CUDA C++ kernels for three storage formats (CSR, ELL, and hybrid) and compared their memory use and execution time across different sparsity patterns. For CSR, I used parallel reductions and atomic operations to distribute the work of long rows across threads.</p>
+  <p>Padding uses extra space, but it lets neighboring threads read adjacent memory locations. I used this trade-off to reduce warp divergence and improve bandwidth utilization.</p>
+</article>
+<article id="cnn">
+  <h2>Faster convolution for CNN inference</h2>
+  <p>I implemented the forward pass of a convolutional layer on the CPU and in CUDA, then used the initial GPU kernel as a baseline.</p>
+  <p>Neighboring outputs use many of the same input pixels. I loaded tiles into shared memory so threads could reuse those pixels, and fused kernels to avoid writing intermediate results to global memory. The optimized layer ran faster without reducing inference accuracy.</p>
+</article>
 <article id="gomoku">
   <h2>Gomoku engine</h2>
   <p class="meta">Summer 2025</p>

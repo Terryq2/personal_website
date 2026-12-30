@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <title>Terry Qiu | Mathematics and Computer Science</title>
-<meta name="description" content="Terry Qiu studies mathematics and computer science at UIUC. Selected work in backend development, autonomous navigation, and algorithms.">
+<meta name="description" content="Terry Qiu studies mathematics and computer science at UIUC. Selected work in GPU programming, backend development, and autonomous navigation.">
 <link rel="stylesheet" href="style.css">
 <script defer src="site.js"></script>
 </head>
@@ -24,17 +24,18 @@
 </div>
 <section>
   <h2>Experience</h2>
-  <p>As a <a href="experience.html#internship">backend intern</a> at Jiahua Meirui Cinema, I built a Python pipeline that updated financial reports and screening schedules in Feishu every hour.</p>
+  <p>As a <a href="experience.html#internship">backend intern</a> at Jiahua Meirui Cinema, I designed and built a Python pipeline that updated financial reports and screening schedules in Feishu every hour.</p>
   <p>On the Illinois Rover Team, I co-led development of the <a href="experience.html#rover">autonomous navigation system</a> using ROS 2, SLAM, and computer vision. Our team qualified for the 2026 University Rover Challenge.</p>
 </section>
 <section>
   <h2>Projects</h2>
-  <p>My <a href="projects.html#gomoku">Gomoku engine</a> uses <a href="https://github.com/Terryq2/Gomoku/blob/HEAD/strategies/minimax.py">minimax search</a> with alpha–beta pruning. It caches board evaluations so it can reuse them when different move sequences reach the same position.</p>
-  <p>For <a href="projects.html#sr3">image super-resolution</a>, I implemented SR3, a diffusion model that reconstructs a larger image from noise using the original image as a guide.</p>
+  <p>I wrote CUDA C++ kernels for <a href="projects.html#spmv">sparse matrix–vector multiplication</a> and compared how three storage formats handled matrices with uneven row lengths.</p>
+  <p>For <a href="projects.html#cnn">CNN inference</a>, I reduced convolution latency by fusing kernels and reusing data in shared memory.</p>
+  <p>My <a href="projects.html#gomoku">Gomoku engine</a> uses <a href="https://github.com/Terryq2/Gomoku/blob/HEAD/strategies/minimax.py">minimax search</a> with alpha–beta pruning and caches scores for repeated board positions.</p>
 </section>
 <section>
   <h2>Research</h2>
-  <p>At the <a href="research.html#tilings">Illinois Mathematics Lab</a>, I found a new proof of an equal-cardinality condition for a discrete tiling problem. I’m now working with <a href="research.html#geometry">SIGma</a> on how to split a lawn among robotic mowers while keeping the longest route as short as possible.</p>
+  <p>At the <a href="research.html#tilings">Illinois Mathematics Lab</a>, I built a Wang tile solver and found a new proof of an equal-cardinality condition for a discrete tiling problem. I’m now working with <a href="research.html#geometry">SIGma</a> on how to split a lawn among robotic mowers while keeping the longest route as short as possible.</p>
 </section>
 </main>
 <footer class="wrap"><span>© 2026 Terry Qiu</span> <button class="theme" hidden>Dark mode</button></footer>
